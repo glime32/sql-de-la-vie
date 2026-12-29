@@ -12,6 +12,8 @@ Le **Jeu de la vie** de Conway, et toute sa famille de règles « B/S », écrit
 
 ## Lancer
 
+**Télécharger :** [dernière version](https://github.com/glime32/sql-de-la-vie/releases/latest), prêt à servir.
+
 ```sh
 ./vie.sh canon -l 60 -H 34 -g 240     # animation dans le terminal
 ./vie.sh --liste                      # les motifs fournis

@@ -12,6 +12,8 @@ Conway's **Game of Life**, and its whole family of "B/S" rules, written **entire
 
 ## Run
 
+**Download:** [latest release](https://github.com/glime32/sql-de-la-vie/releases/latest), ready to use.
+
 ```sh
 ./vie.sh canon -l 60 -H 34 -g 240     # animation in the terminal
 ./vie.sh --liste                      # the bundled patterns
